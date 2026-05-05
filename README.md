@@ -1,8 +1,10 @@
 # GrokOOD
-official repository for ... !
-[] " "
-[] " "
-GrokOOD is an open-source toolbox for Out-of-Distribution (OOD) Generalization in Remote Sensing target detection and recognition.
+
+**GrokOOD** is an open-source toolbox for Out-of-Distribution (OOD) Generalization in Remote Sensing target detection and recognition.
+
+## Official Repository
+- [Paper Title]()
+- [Code Repository]()
 
 ## Installation
 ### Step 1: Create a conda environment
